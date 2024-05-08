@@ -87,3 +87,13 @@ Shout | 25 | .0103
 Deep | 25 | .0103
 
 <figcaption role="textbox" aria-multiline="true" aria-label="Table caption text" aria-readonly="false" class="block-editor-rich-text__editable wp-element-caption rich-text" data-wp-block-attribute-key="caption" style="white-space: pre-wrap; min-width: 1px;" contenteditable="true">﻿</figcaption></figure></div><figure style="position: relative; user-select: auto; width: 64%; height: auto; max-width: 100%; min-width: 10%; box-sizing: border-box; flex-shrink: 0;" class="components-resizable-box__container wp-block-media-text__media editor-media-container__resizer" axis="x"><img src="https://sites.temple.edu/tudsc/files/2024/05/Metal.png" alt=""></figure>
+<div class="wp-block-media-text__content block-editor-block-list__layout" data-is-drop-zone="true"><p role="document" aria-multiline="true" aria-label="Block: Paragraph" aria-readonly="false" class="block-editor-rich-text__editable block-editor-block-list__block wp-block is-selected has-text-align-center has-medium-font-size wp-block-paragraph rich-text" id="block-8ae23b8f-d736-468c-a01d-9bd3314d4b56" data-block="8ae23b8f-d736-468c-a01d-9bd3314d4b56" data-type="core/paragraph" data-title="Paragraph" data-empty="false" data-wp-block-attribute-key="content" style="white-space: pre-wrap; min-width: 1px; font-size: 20px;" contenteditable="true"><strong data-rich-text-format-boundary="true">Top 5 Vocal Sound Descriptors for Jazz Genre </strong></p><figure tabindex="0" class="block-editor-block-list__block wp-block is-style-stripes has-small-font-size wp-block-table" id="block-265e03c7-c272-47f5-8615-534b227d4f9b" role="document" aria-label="Block: Table" data-block="265e03c7-c272-47f5-8615-534b227d4f9b" data-type="core/table" data-title="Table" style="font-size: 13px;">
+Word | Frequency | Frequencyratio (%)
+-- | -- | --
+Deep | 10 | .0076
+Soft | 8 | .0061
+Whisper | 8 | .0061
+Scream | 6 | .0046
+Drone | 5 | .0038
+
+<figcaption role="textbox" aria-multiline="true" aria-label="Table caption text" aria-readonly="false" class="block-editor-rich-text__editable wp-element-caption rich-text" data-wp-block-attribute-key="caption" style="white-space: pre-wrap; min-width: 1px;" contenteditable="true">﻿</figcaption></figure></div><figure style="position: relative; user-select: auto; width: 64%; height: auto; max-width: 100%; min-width: 10%; box-sizing: border-box; flex-shrink: 0;" class="components-resizable-box__container wp-block-media-text__media editor-media-container__resizer" axis="x"><img src="https://sites.temple.edu/tudsc/files/2024/05/Jazz.png" alt=""></figure>
