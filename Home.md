@@ -1,6 +1,6 @@
 <!-- wp:media-text {"mediaPosition":"right","mediaId":9013,"mediaLink":"https://sites.temple.edu/tudsc/?attachment_id=9013","mediaType":"image","mediaWidth":64,"imageFill":false,"fontSize":"small"} -->
 <div class="wp-block-media-text has-media-on-the-right is-stacked-on-mobile has-small-font-size" style="grid-template-columns:auto 64%"><div class="wp-block-media-text__content"><!-- wp:paragraph {"align":"center","fontSize":"medium"} -->
-<p class="has-text-align-center has-medium-font-size"><strong>Top 5 Vocal Sound Descriptors for Rock Genre&nbsp;</strong></p>
+
 <!-- /wp:paragraph -->
 
 <!-- wp:table {"hasFixedLayout":true,"className":"is-style-stripes","fontSize":"small"} -->
