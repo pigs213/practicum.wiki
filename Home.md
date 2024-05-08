@@ -1,1 +1,1 @@
-![s](https://drive.google.com/file/d/1MJpTo8A_VuIm9nRRPOhjH6MeamhXmAGU/)
+<a href="https://drive.google.com/file/d/1MJpTo8A_VuIm9nRRPOhjH6MeamhXmAGU"><img src="https://drive.google.com/uc?export=view&id=<FILEID>" style="width: 650px; max-width: 100%; height: auto" title="Click to enlarge picture" />
