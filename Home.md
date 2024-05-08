@@ -5,13 +5,7 @@
 
 <!-- wp:table {"hasFixedLayout":true,"className":"is-style-stripes","fontSize":"small"} -->
 <figure class="wp-block-table is-style-stripes has-small-font-size">
-Word | Frequency | Frequencyratio (%)
--- | -- | --
-Deep | 303 | .0092
-Soft | 271 | .0082
-Whisper | 210 | .0064
-Scream | 204 | .0062
-Drone | 189 | .0057
+
 
 </figure>
 <!-- /wp:table --></div><figure class="wp-block-media-text__media"><img src="https://sites.temple.edu/tudsc/files/2024/05/Metal.png" alt="" class="wp-image-9016 size-full"/></figure></div>
